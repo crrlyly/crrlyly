@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>I'm a recent graduate from Rutgers University majoring in Computer Science and ITI.</b><br>
-  I’m passionate about <b>UI/UX, frontend web development, data analysis, and web design</b>.<br>
+  I’m passionate about <b>UI/UX, full stack engineering, data analysis, and ai applications engineering</b>.<br>
   I enjoy crafting clean, responsive, and user-focused applications.<br>
   Currently building with <code>TypeScript</code>, <code>React</code>, <code>Node.js with Express</code>, <code>SQL</code>, and more!
 </p>
