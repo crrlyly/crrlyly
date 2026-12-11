@@ -42,7 +42,7 @@
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=crrlyly&layout=donut-vertical&theme=radical&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=crrlyly&layout=donut-vertical&theme=radical&langs_count=8&hide=jupyter%20notebook"
     alt="Top Languages"
   />
 </p>
@@ -51,7 +51,7 @@
 
 ### 💻 Currently Learning
 
-- 🧠 Deepening my skills in **React**, **Node.js**, **Three.js**, and **MySQL**
+- 🧠 Deepening my skills in **React**, **Node.js**, and **MySQL**
 - 🤖 Tinkering with beginner **Machine Learning** models in Python
 
 ---
