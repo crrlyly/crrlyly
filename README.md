@@ -52,7 +52,8 @@
 ### 💻 Currently Learning
 
 - 🧠 Deepening my skills in **React**, **Node.js**, and **MySQL**
-- 🤖 Tinkering with beginner **Machine Learning** models in Python
+- 🛠️ Building **AI-powered applications**: connecting LLMs to real apps with APIs and local models (Ollama)
+- 📰 Experimenting with **summarization pipelines**: RSS feeds in, short briefs out, with checks against hallucinations
 
 ---
 
